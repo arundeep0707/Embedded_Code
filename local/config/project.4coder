@@ -1,0 +1,80 @@
+version(2);
+project_name = "tamil";
+
+patterns = {
+	"*.c",
+	"*.cpp",
+	"*.h",
+	"*.bat",
+	"*.4coder",
+	"*.mdesk",
+	"*.txt",
+};
+
+blacklist_patterns = {
+	".*",
+	"third_party"
+};
+
+load_paths = {
+	.win = {
+		{ .path = "..\\..\\.", .recursive = false, .relative = true, },
+		{ .path = "..\\..\\code", .recursive = true, .relative = true, },
+		{ .path = "..\\", .recursive = true, .relative = true, },
+	},
+};
+
+commands = {
+	.build_debug = {
+		.win = "timed_build.bat msvc debug",
+		.out = "*compilation*",
+		.footer_panel = true,
+		.save_dirty_files = true,
+		.cursor_at_end = false,
+	},
+	.build_release = {
+		.win = "timed_build.bat msvc release",
+		.out = "*compilation*",
+		.footer_panel = true,
+		.save_dirty_files = true,
+		.cursor_at_end = false,
+	},
+	.debug = {
+		.win = "debug raddbg",
+		.out = "*compilation*",
+		.footer_panel = true,
+		.save_dirty_files = true,
+		.cursor_at_end = false,
+	},
+	.run = {
+		.win = "run.bat",
+		.out = "*compilation*",
+		.footer_panel = true,
+		.save_dirty_files = true,
+		.cursor_at_end = false,
+	},
+	.cloc = {
+		.win = "count_lines.bat",
+		.out = "*compilation*",
+		.footer_panel = true,
+		.save_dirty_files = true,
+		.cursor_at_end = false,
+	},
+	.lazygit = {
+		.win = "lzgit.bat",
+		.out = "*compilation*",
+		.footer_panel = true,
+		.save_dirty_files = true,
+		.cursor_at_end = false,
+	},
+};
+
+fkey_command = {
+	.F1 = "build_debug",
+	.F2 = "debug",
+	.F3 = "run",
+	.F5 = "build_release",
+	.F10 = "cloc",
+	.F12 = "lazygit",
+};
+
