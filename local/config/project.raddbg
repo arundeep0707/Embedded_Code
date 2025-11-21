@@ -10,3 +10,8 @@ debug_info:
   path: "D:/code/dev_envm/build/main.pdb"
   timestamp: 66198923227890
 }
+debug_info:
+{
+  path: "D:/code/embedded_code/build/main.pdb"
+  timestamp: 66199016132443
+}
