@@ -2,23 +2,14 @@
 
 recent_file: path: "../../code/main.c"
 recent_file: path: "../../../../a/_work/1/s/src/vctools/crt/vcstartup/src/startup/exe_common.inl"
-recent_file: path: "../../../../os/obj/amd64fre/minkernel/crts/ucrt/src/appcrt/heap/mt/objfre/amd64/minkernel/crts/ucrt/src/appcrt/heap/malloc_base.cpp"
-recent_file: path: "../../../../os/obj/amd64fre/minkernel/crts/ucrt/src/appcrt/heap/mt/objfre/amd64/minkernel/crts/ucrt/src/appcrt/heap/malloc.cpp"
 recent_file: path: "C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/stdio.h"
-recent_file: path: "../../code/arun.h"
-recent_file: path: "../../../../os/obj/amd64fre/minkernel/crts/ucrt/src/appcrt/stdio/mt/objfre/amd64/minkernel/crts/ucrt/src/appcrt/stdio/_file.cpp"
-debug_info:
-{
-  path: "D:/code/dev_envm/build/main.pdb"
-  timestamp: 66198923227890
-}
 debug_info:
 {
   path: "D:/code/embedded_code/build/main.pdb"
-  timestamp: 66199363936752
+  timestamp: 66199454707401
 }
 debug_info:
 {
   path: "D:/code/embedded_code/build/main.rdi"
-  timestamp: 66199362106971
+  timestamp: 66199454329465
 }
