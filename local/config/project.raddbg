@@ -1,15 +1,8 @@
 // raddbg 0.9.24 project file
 
 recent_file: path: "../../code/main.c"
-recent_file: path: "../../../../a/_work/1/s/src/vctools/crt/vcstartup/src/startup/exe_common.inl"
-recent_file: path: "C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/stdio.h"
 debug_info:
 {
   path: "D:/code/embedded_code/build/main.pdb"
-  timestamp: 66199454707401
-}
-debug_info:
-{
-  path: "D:/code/embedded_code/build/main.rdi"
-  timestamp: 66199454329465
+  timestamp: 66199626443235
 }
