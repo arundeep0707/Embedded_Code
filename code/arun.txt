@@ -1,2 +1,0 @@
-add -> need to add two numbers
-sub -> need to sub two numbers

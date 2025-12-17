@@ -37,7 +37,8 @@ if not exist "%_build_%" mkdir "%_build_%"
 :: --- Compile main.c
 pushd %_build_%
 del *.pdb >nul 2>&1
-%compile% %~dp0code\main.c %compile_link% %compile_out%main.exe || exit /b 1
+::%compile% %~dp0code\main.c %compile_link% %compile_out%main.exe || exit /b 1
+%compile% %~dp0code\main.c %~dp0code\provider.c %compile_link% %compile_out%main.exe || exit /b 1
 popd
 
 :: --- Cleanup env vars
